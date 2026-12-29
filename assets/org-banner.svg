@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Mask Green - Zero-Trust AI Systems">
+  <defs>
+    <linearGradient id="obg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A0F"/>
+      <stop offset="60%" stop-color="#0B1520"/>
+      <stop offset="100%" stop-color="#071B15"/>
+    </linearGradient>
+    <linearGradient id="oacc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#obg)" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="80" cy="84" r="6" fill="#10B981"/>
+  <text x="96" y="89" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1">OPEN-SOURCE ENGINEERING LAB</text>
+  <text x="74" y="148" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">MASK GREEN</text>
+  <rect x="76" y="164" width="110" height="4" rx="2" fill="url(#oacc)"/>
+  <text x="76" y="202" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5">Zero-Trust AI Sandboxes  ·  Deterministic Agent Harnesses  ·  Procedural WebGL &amp; Developer Tooling</text>
+</svg>
