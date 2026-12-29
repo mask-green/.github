@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/org-banner.svg" alt="Mask Green — Zero-Trust AI Systems" width="100%"/>
+  <img src="https://raw.githubusercontent.com/mask-green/.github/main/assets/org-banner.svg" alt="Mask Green — Zero-Trust AI Systems" width="100%"/>
 </p>
 
 We engineer fail-closed sandboxes, deterministic agent harnesses, and low-overhead verification tooling for high-reliability AI development workflows.
