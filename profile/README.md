@@ -9,6 +9,8 @@ We engineer fail-closed sandboxes, deterministic agent harnesses, and low-overhe
 ### Flagship Open-Source Projects
 
 - **[`ai-capsule`](https://github.com/mask-green/ai-capsule)** — 7-layer fail-closed containerized AI devbox, shared-netns kernel `TPROXY` + dual-`nftables` kill-switch architecture, isolated browser launcher, offline Bun CLI symbol-table auditor, and **28/28** workspace hygiene suite for **macOS & Linux**.
+- **[`agent-redteam-fixtures`](https://github.com/mask-green/agent-redteam-fixtures)** — 12 canary-instrumented supply-chain & sandbox trap repositories (`git fsmonitor`, symlinks, `1.6 MiB` PNG `zTXt` bombs, EXIF/XMP injections, `.claude/settings.json` / `.mcp.json` hijacks, UID credential harvesting) with a unified CLI & SARIF 2.1.0 evaluator for AI coding agents.
+- **[`policy-portability-lab`](https://github.com/mask-green/policy-portability-lab)** — Cross-OS differential equivalence & drift verifier (`macOS Seatbelt` vs `Linux Bubblewrap` vs `Docker` vs `sandbox-runtime`) running 16 hermetic probes to catch `AF_UNIX` VFS-vs-NetNS bypasses, `/tmp -> /private/tmp` firmlink drift, UDP DNS leaks, and `EPERM` vs `ENOENT` existence oracles.
 
 ---
 
