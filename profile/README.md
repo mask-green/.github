@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mask-green/.github/main/assets/org-banner.svg" alt="Mask Green — Zero-Trust AI Systems" width="100%"/>
+  <img src="https://raw.githubusercontent.com/mask-green/.github/main/assets/org-banner.svg" alt="Mask Green — Fail-Closed AI Systems" width="100%"/>
 </p>
 
-We engineer fail-closed sandboxes, deterministic agent harnesses, and low-overhead verification tooling for high-reliability AI development workflows.
+We engineer fail-closed sandboxes, deterministic agent harnesses, and low-overhead verification tooling for high-reliability AI development workflows on **Linux** and **macOS**.
 
 ---
 
 ### Flagship Open-Source Projects
 
-- **[`ai-capsule`](https://github.com/mask-green/ai-capsule)** — 7-layer containerized AI devbox, shared-netns kernel `TPROXY` + dual-`nftables` kill-switch architecture, isolated browser launcher, offline Bun CLI symbol-table auditor, and **28/28** workspace hygiene suite for macOS.
+- **[`ai-capsule`](https://github.com/mask-green/ai-capsule)** — 7-layer fail-closed containerized AI devbox, shared-netns kernel `TPROXY` + dual-`nftables` kill-switch architecture, isolated browser launcher, offline Bun CLI symbol-table auditor, and **28/28** workspace hygiene suite for **macOS & Linux**.
 
 ---
 
